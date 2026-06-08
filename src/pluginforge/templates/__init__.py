@@ -1,0 +1,1 @@
+# PluginForge-CLI Templates Package
